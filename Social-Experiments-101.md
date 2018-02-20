@@ -85,4 +85,4 @@ Want to make a fool out of yourself on stage doing improv?  Well, that's what th
 
 Getting comfortable with cold approaches makes every other social interaction seem ridiculously easy in comparison.
 
-These are my favorite social experiments and I do at least 2 of them practically daily.  Don't like mine?  That's cool, make up your own!  As long as you're being social and doing something that makes you mildly uncomfortable, you're getting out of your comfort zone and your on the path to self improvement!
+These are my favorite social experiments and I do at least 2 of them practically daily.  Don't like mine?  That's cool, make up your own!  As long as you're being social and doing something that makes you mildly uncomfortable, you're getting out of your comfort zone and you're on the path to self-improvement!
